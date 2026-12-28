@@ -1,122 +1,85 @@
+<img src="./assets/terminal.svg" width="100%" alt="Mohand Omar Moussa — Data Engineering and AI · FST Tangier, Morocco">
 
-<h1 align="center">MOHAND OMAR MOUSSA</h1>
+[Portfolio](https://moussa-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/moussa-mohand-omar) · [Email](mailto:mussumuhand@gmail.com)
 
-<h3 align="center">
-  Data Engineer | AI Engineer | Software Engineering Student
-</h3>
+I’m **Mohand Omar Moussa**, a final-year Software and Intelligent Systems engineering student at FST Tangier. I build data pipelines, recommendation systems and AI tools that run locally.
 
-<p align="center">
-  Final-Year Software & Intelligent Systems Engineering Student
-  <br>
-  Faculty of Sciences and Technology of Tangier, Morocco
-</p>
+Looking for a **six-month engineering internship starting in February 2027**.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=moussa-mohand2005&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile views" />
-  <img src="https://img.shields.io/badge/Focus-Data%20Engineering-0078D4?style=flat-square" />
-  <img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence-8B5CF6?style=flat-square" />
-  <img src="https://img.shields.io/badge/Available-February%202027-2EA44F?style=flat-square" />
-</p>
+## `$ ls ~/projects`
 
-<p align="center">
-  <a href="https://moussa-portfolio.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/moussa-mohand-omar">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:mussumuhand@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+### [Football Tracking Analytics](https://github.com/moussa-mohand2005/Football-Tracking-Analytics-Pipeline)
 
----
+Processed **11.4 million position records across 9 matches**. Airflow coordinates validation and dbt transformations across Bronze, Silver and Gold layers in BigQuery. Terraform provisions the cloud infrastructure.
 
-## About Me
+`Python` `SQL` `Airflow` `dbt` `BigQuery` `GCS` `Pandera` `Terraform`
 
-I am a final-year engineering student specializing in **Software and Intelligent Systems** at the Faculty of Sciences and Technology of Tangier, Morocco.
+### [SmartRecs](https://github.com/moussa-mohand2005/SmartRecs)
 
-My interests lie at the intersection of **Data Engineering, Artificial Intelligence, Cloud Computing, and Software Engineering**.
+Combined batch and streaming data from **500,000 records** to train an ALS recommender. The model reached **45.34% Recall@10** and **0.1908 NDCG@10**. FastAPI serves recommendations from Redis.
 
-I enjoy building end-to-end systems, from data ingestion and distributed processing to machine learning, model deployment, and production-oriented software applications.
+`PySpark` `Kafka` `Airflow` `Spark MLlib` `FastAPI` `Redis`
 
-- Building scalable batch and streaming data pipelines.
-- Designing cloud-native data and machine learning architectures.
-- Developing AI agents, RAG systems, and local LLM applications.
-- Engineering modular and maintainable software systems.
-- Exploring distributed computing, automation, and intelligent systems.
-- Currently seeking a **6-month final-year engineering internship starting in February 2027**.
+### [Forge Local Engineering Studio](https://github.com/moussa-mohand2005/forge)
+
+Built a local coding assistant with **6 specialized agents**. Qwen2.5-Coder runs through llama.cpp, agents call tools over MCP, and Docker isolates code execution.
+
+`Python` `LangGraph` `Qwen` `llama.cpp` `MCP` `JSON-RPC` `Docker`
+
+<details>
+<summary><b>More projects</b> · Smart Fashion Intelligence, Smart Farm, DeRent5</summary>
+
+### Smart Fashion Intelligence
+
+**Data Science | Machine Learning | MLOps**
+
+An intelligent fashion analytics platform combining data processing, predictive modeling, and cloud deployment.
+
+- Prepared a dataset of 5,000 products from 45 stores.
+- Developed product classification and recommendation models.
+- Integrated LLM-based data enrichment.
+- Built cloud-based machine learning workflows.
+
+**Stack:** Python · XGBoost · Pandas · Gemini · Groq · Vertex AI · Kubeflow · Cloud Run · Docker
 
 ---
 
-## Technical Expertise
+### Smart Farm — Connected Weather Station
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**Internet of Things | Environmental Monitoring**
 
-### Data Engineering
+An IoT simulation platform designed for agricultural and environmental monitoring.
 
-- ETL / ELT Pipelines
-- Batch & Stream Processing
-- Distributed Data Processing
-- Data Warehousing
-- Medallion Architecture
-- Data Quality & Validation
-- Workflow Orchestration
-- Data Modeling
+- Simulated connected agricultural and weather sensors.
+- Integrated MQTT communication and Node-RED processing workflows.
+- Built a real-time monitoring dashboard connected to Firebase.
 
-</td>
-<td width="50%" valign="top">
-
-### Artificial Intelligence
-
-- Machine Learning
-- Deep Learning
-- Generative AI
-- Retrieval-Augmented Generation
-- Multi-Agent Systems
-- Recommendation Systems
-- Multimodal AI
-- Model Evaluation & Deployment
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Cloud & MLOps
-
-- Google Cloud Platform
-- Cloud-Native Architectures
-- Infrastructure as Code
-- Containerization
-- ML Pipeline Orchestration
-- Model Serving
-- Cloud Storage
-- Distributed Systems
-
-</td>
-<td width="50%" valign="top">
-
-### Software Engineering
-
-- Backend & Full Stack Development
-- Microservices Architecture
-- REST APIs
-- Object-Oriented Programming
-- Design Patterns
-- Asynchronous Communication
-- Software Testing
-- Agile Methodologies
-
-</td>
-</tr>
-</table>
+**Stack:** MQTT · Node-RED · Angular · TypeScript · Firebase
 
 ---
 
-## Technology Stack
+### DeRent5
+
+**Microservices | Blockchain | Software Architecture**
+
+A decentralized real estate rental management application combining blockchain and traditional backend services.
+
+**Stack:** Java · Spring Boot · Solidity · Hardhat · RabbitMQ · PostgreSQL · Docker
+
+</details>
+
+## `$ cat stack.conf`
+
+| Area | Tools |
+| :--- | :--- |
+| Data pipelines | Python, SQL, Spark, Kafka, Airflow, dbt, Pandera |
+| Storage | BigQuery, Cloud Storage, PostgreSQL, MongoDB, Redis |
+| ML & AI | PyTorch, scikit-learn, XGBoost, LangGraph, FAISS, llama.cpp |
+| Cloud & MLOps | Google Cloud, Vertex AI, Kubeflow, Cloud Run, Terraform, Docker, Linux |
+| Applications | FastAPI, Java, Spring Boot, TypeScript, React, Angular |
+
+<details>
+<summary>Full technology stack</summary>
 
 ### Programming Languages
 
@@ -212,186 +175,47 @@ I enjoy building end-to-end systems, from data ingestion and distributed process
   <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" />
 </p>
 
----
+</details>
 
-## Featured Projects
+## `$ history | grep work`
 
-### Football Tracking Analytics Pipeline
+| Organization | Role & work | Period |
+| :--- | :--- | :--- |
+| **Holomera** | Founder & Full Stack Developer · Built three SaaS applications for business operations and analytics. | 2025 – Present |
+| **3LM Solutions** | Full Stack & AI Engineering Intern · Built a multichannel AI assistant for appointment scheduling. | Jul – Aug 2026 |
+| **Majji Academy** | Co-founder & Full Stack Developer · Co-developed a learning platform with about 3,000 registered users. | Dec 2024 – Oct 2025 |
+| **Dinomite Studio** | Full Stack & Unity Developer · Contributed to an educational game and its real-time analytics dashboard. | Jun – Aug 2025 |
 
-**Data Engineering | Cloud Computing | Distributed Analytics**
+## `$ cat education.log`
 
-An end-to-end data engineering pipeline for processing and analyzing football tracking data.
+**Faculty of Sciences and Technology of Tangier** · Abdelmalek Essaâdi University, Morocco
 
-- Processed approximately 11.4 million positional observations across nine football matches.
-- Implemented a Bronze, Silver, and Gold Medallion architecture.
-- Designed automated data validation, transformation, and orchestration workflows.
-- Provisioned cloud infrastructure using Terraform.
+- **2024 – Present** · Engineering degree in Software and Intelligent Systems
+- **2022 – 2024** · DEUST in Mathematics, Computer Science, Physics and Chemistry
 
-**Stack:** Python · SQL · Airflow · dbt · BigQuery · GCS · MongoDB · Pandera · Terraform
+**NVIDIA Certificates of Competency** · December 2026
 
-[View Repository](https://github.com/moussa-mohand2005/Football-Tracking-Analytics-Pipeline)
+- Building RAG Agents with LLMs
+- Building AI Agents with Multimodal Models
 
----
+## `$ git log --author=moussa`
 
-### Forge Local Engineering Studio
+[![GitHub contribution calendar for moussa-mohand2005](https://ghchart.rshah.org/159957/moussa-mohand2005)](https://github.com/moussa-mohand2005?tab=overview)
 
-**Agentic AI | Local LLMs | Software Engineering**
-
-A locally hosted AI-powered software engineering assistant designed to analyze and modify source code.
-
-- Built an architecture of six specialized AI agents.
-- Integrated Qwen2.5-Coder through llama.cpp and GGUF models.
-- Implemented MCP-based tool integration using JSON-RPC.
-- Isolated code execution within Docker containers.
-
-**Stack:** Python · LangGraph · Qwen · llama.cpp · Docker · MCP · JSON-RPC
-
-[View Repository](https://github.com/moussa-mohand2005/forge)
-
----
-
-### SmartRecs
-
-**Data Engineering | Machine Learning | Recommendation Systems**
-
-A distributed recommendation platform combining batch and streaming data processing with machine learning.
-
-- Processed approximately 500,000 records using Spark and Kafka.
-- Implemented collaborative filtering through Alternating Least Squares.
-- Achieved a Recall@10 of 45.34% and an NDCG@10 of 0.1908.
-- Exposed recommendations through FastAPI and Redis.
-
-**Stack:** Python · PySpark · Kafka · Airflow · Spark MLlib · FastAPI · Redis
-
-[View Repository](https://github.com/moussa-mohand2005/SmartRecs)
-
----
-
-### Smart Fashion Intelligence
-
-**Data Science | Machine Learning | MLOps**
-
-An intelligent fashion analytics platform combining data processing, predictive modeling, and cloud deployment.
-
-- Prepared a dataset of 5,000 products from 45 stores.
-- Developed product classification and recommendation models.
-- Integrated LLM-based data enrichment.
-- Built cloud-based machine learning workflows.
-
-**Stack:** Python · XGBoost · Pandas · Gemini · Groq · Vertex AI · Kubeflow · Cloud Run · Docker
-
----
-
-### Smart Farm — Connected Weather Station
-
-**Internet of Things | Environmental Monitoring**
-
-An IoT simulation platform designed for agricultural and environmental monitoring.
-
-- Simulated connected agricultural and weather sensors.
-- Integrated MQTT communication and Node-RED processing workflows.
-- Built a real-time monitoring dashboard connected to Firebase.
-
-**Stack:** MQTT · Node-RED · Angular · TypeScript · Firebase
-
----
-
-### DeRent5
-
-**Microservices | Blockchain | Software Architecture**
-
-A decentralized real estate rental management application combining blockchain and traditional backend services.
-
-**Stack:** Java · Spring Boot · Solidity · Hardhat · RabbitMQ · PostgreSQL · Docker
-
----
-
-## Professional Experience
-
-| Organization | Position | Period |
-|---|---|---|
-| **Holomera** | Founder & Full Stack Developer | 2025 – Present |
-| **3LM Solutions** | Full Stack & AI Engineering Intern | Jul 2026 – Aug 2026 |
-| **Majji Academy** | Co-founder & Full Stack Developer | Dec 2024 – Oct 2025 |
-| **Dinomite Studio** | Full Stack & Unity Developer | Jun 2025 – Aug 2025 |
-
-### Experience Highlights
-
-- Developed three SaaS applications for business operations and analytics.
-- Developed a multi-channel AI assistant for automated appointment scheduling.
-- Co-developed an e-learning platform serving approximately 3,000 registered users.
-- Contributed to an educational Unity game and its real-time analytics dashboard.
-
----
-
-## Certifications
-
-<p>
-  <img src="https://img.shields.io/badge/NVIDIA-Deep%20Learning%20Institute-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
-</p>
-
-**NVIDIA — Certificates of Competency**
-
-- Building RAG Agents with LLMs — December 2026
-- Building AI Agents with Multimodal Models — December 2026
-
----
-
-## Education
-
-### Engineering Degree — Software & Intelligent Systems
-
-**Faculty of Sciences and Technology of Tangier**  
-Abdelmalek Essaâdi University, Morocco  
-2024 – Present
-
-### DEUST — Mathematics, Computer Science, Physics and Chemistry
-
-**Faculty of Sciences and Technology of Tangier**  
-Abdelmalek Essaâdi University, Morocco  
-2022 – 2024
-
----
-
-## GitHub Statistics
+<details>
+<summary>GitHub statistics</summary>
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=moussa-mohand2005&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=moussa-mohand2005&layout=compact&theme=tokyonight&hide_border=true" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=moussa-mohand2005&show_icons=true&theme=github_dark&hide_border=true" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=moussa-mohand2005&layout=compact&theme=github_dark&hide_border=true" />
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=moussa-mohand2005&theme=tokyonight&hide_border=true" />
+  <img width="70%" src="https://streak-stats.demolab.com?user=moussa-mohand2005&theme=github_dark&hide_border=true" />
 </p>
+
+</details>
 
 ---
 
-## Current Focus
-
-- Distributed Data Engineering & Cloud Data Platforms
-- Scalable Machine Learning Systems
-- Agentic AI & Local LLM Architectures
-- Data Quality, Automation & Infrastructure as Code
-- Production-Oriented Software Engineering
-
----
-
-## Let's Connect
-
-I am open to opportunities, technical collaborations, and discussions in Data Engineering, Artificial Intelligence, and Software Engineering.
-
-<p align="center">
-  <a href="https://moussa-portfolio.vercel.app">
-    <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/moussa-mohand-omar">
-    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:mussumuhand@gmail.com">
-    <img src="https://img.shields.io/badge/Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
-<p align="center">
-  <i>Building intelligent systems, scalable data platforms, and meaningful software solutions.</i>
-</p>
+**`moussa@tangier:~$`** [Get in touch](mailto:mussumuhand@gmail.com) · [Explore my repositories](https://github.com/moussa-mohand2005?tab=repositories)

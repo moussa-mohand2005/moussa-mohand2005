@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 366" width="900" height="366" role="img" aria-labelledby="title">
+<title id="title">Mohand Omar Moussa · Data Engineering and AI · Tangier, Morocco</title>
+<style>
+text{font-family:"DejaVu Sans Mono",Consolas,monospace;fill:#e5f1ea;font-size:18px}
+.mint{fill:#60f797}.dim{fill:#9ab0aa}.tiny{font-size:14px}.key{fill:#60f797;font-weight:bold}
+@media(prefers-reduced-motion:no-preference){
+#typing{animation:type 1s steps(8) both}
+@keyframes type{from{width:0}to{width:88px}}
+#output{animation:show .35s 1s both}
+@keyframes show{from{opacity:0}to{opacity:1}}
+#cursor{animation:blink 1.2s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.packet{animation:flow 5s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-170}}
+}
+</style>
+<defs><clipPath id="cmd"><rect id="typing" x="278" y="48" width="88" height="38"/></clipPath>
+<linearGradient id="ink" gradientUnits="userSpaceOnUse" x2="0" y1="105" y2="268"><stop stop-color="#b1ffcb"/><stop offset="1" stop-color="#2cd77a"/></linearGradient></defs>
+<rect width="900" height="366" rx="16" fill="#080f10"/>
+<path d="M0 40H900M24 294H876" stroke="#23332f"/>
+<circle cx="25" cy="21" r="6" fill="#ff736e"/><circle cx="45" cy="21" r="6" fill="#f5c05c"/><circle cx="65" cy="21" r="6" fill="#53da82"/>
+<text x="450" y="26" text-anchor="middle" class="tiny dim">moussa@tangier  —  ~/portfolio</text>
+<text x="25" y="74"><tspan class="key">moussa@tangier</tspan><tspan class="dim">:~/git</tspan> $</text>
+<text x="278" y="74" clip-path="url(#cmd)">neofetch</text>
+<g id="output">
+<text xml:space="preserve" x="25" y="128" style="fill:url(#ink);font-weight:bold;font-size:20px">██&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;██&#160;&#160;██&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;██</text>
+<text xml:space="preserve" x="25" y="144" style="fill:url(#ink);font-weight:bold;font-size:20px">███&#160;&#160;&#160;&#160;&#160;&#160;███&#160;&#160;███&#160;&#160;&#160;&#160;&#160;&#160;███</text>
+<text xml:space="preserve" x="25" y="160" style="fill:url(#ink);font-weight:bold;font-size:20px">████&#160;&#160;&#160;&#160;████&#160;&#160;████&#160;&#160;&#160;&#160;████</text>
+<text xml:space="preserve" x="25" y="176" style="fill:url(#ink);font-weight:bold;font-size:20px">██&#160;██&#160;&#160;██&#160;██&#160;&#160;██&#160;██&#160;&#160;██&#160;██</text>
+<text xml:space="preserve" x="25" y="192" style="fill:url(#ink);font-weight:bold;font-size:20px">██&#160;&#160;████&#160;&#160;██&#160;&#160;██&#160;&#160;████&#160;&#160;██</text>
+<text xml:space="preserve" x="25" y="208" style="fill:url(#ink);font-weight:bold;font-size:20px">██&#160;&#160;&#160;██&#160;&#160;&#160;██&#160;&#160;██&#160;&#160;&#160;██&#160;&#160;&#160;██</text>
+<text xml:space="preserve" x="25" y="224" style="fill:url(#ink);font-weight:bold;font-size:20px">██&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;██&#160;&#160;██&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;██</text>
+<text xml:space="preserve" x="25" y="240" style="fill:url(#ink);font-weight:bold;font-size:20px">██&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;██&#160;&#160;██&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;██</text>
+<text xml:space="preserve" x="25" y="256" style="fill:url(#ink);font-weight:bold;font-size:20px">██&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;██&#160;&#160;██&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;██</text>
+<text x="380" y="128" style="font-size:28px;font-weight:bold">Mohand Omar Moussa</text>
+<text x="380" y="163"><tspan class="key">Focus</tspan><tspan x="500">Data Engineering + AI</tspan></text>
+<text x="380" y="192"><tspan class="key">Based in</tspan><tspan x="500">Tangier, Morocco</tspan></text>
+<text x="380" y="221"><tspan class="key">School</tspan><tspan x="500">FST Tangier · Final year</tspan></text>
+<text x="380" y="250"><tspan class="key">Stack</tspan><tspan x="500">Python / SQL / Spark / dbt</tspan></text>
+<rect x="380" y="267" width="32" height="10" fill="#13583c"/><rect x="412" y="267" width="32" height="10" fill="#1b9457"/><rect x="444" y="267" width="32" height="10" fill="#31cd76"/><rect x="476" y="267" width="32" height="10" fill="#60f797"/><rect x="508" y="267" width="32" height="10" fill="#a4fac4"/><rect x="540" y="267" width="32" height="10" fill="#e5f1ea"/>
+<text x="25" y="337" class="key">$</text><rect id="cursor" x="47" y="320" width="10" height="21" fill="#60f797"/>
+<text x="263" y="335" class="tiny mint" text-anchor="middle">ingest</text><path d="M312 330h71" stroke="#28463a" stroke-width="2"/><path d="M312 330h71" stroke="#60f797" stroke-width="3" stroke-dasharray="9 76" class="packet"/><text x="433" y="335" class="tiny mint" text-anchor="middle">validate</text><path d="M482 330h71" stroke="#28463a" stroke-width="2"/><path d="M482 330h71" stroke="#60f797" stroke-width="3" stroke-dasharray="9 76" class="packet"/><text x="603" y="335" class="tiny mint" text-anchor="middle">transform</text><path d="M652 330h71" stroke="#28463a" stroke-width="2"/><path d="M652 330h71" stroke="#60f797" stroke-width="3" stroke-dasharray="9 76" class="packet"/><text x="773" y="335" class="tiny mint" text-anchor="middle">serve</text>
+</g></svg>
